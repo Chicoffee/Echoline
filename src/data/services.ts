@@ -1,5 +1,6 @@
 import type { ServiceItem} from '../types/service'
 import Patch3_8 from '../assets/service-cards/account-maintenance/3-8.png'
+import Patch4_0 from '../assets/service-cards/account-maintenance/4-0.jpg'
 import Jinzhou from '../assets/service-cards/map-exploration/Jinzhou.webp'
 import Blackshores from '../assets/service-cards/map-exploration/The_Black_Shores.webp'
 import Rinascita from '../assets/service-cards/map-exploration/Rinascita.webp'
@@ -15,6 +16,18 @@ export const specialOffers: ServiceItem[] = [
         price: 1000,
         features: [
             "Everything within the patch are included from events to map exploration.",
+            "Runs from day 1 to last day of the patch.",
+            "Dailies and weekly tasks are included with update everyday.",
+            "Endgame content are included but varies depending on account.",
+        ],
+    },
+    {
+        id: "patch-4-0",
+        title: "Account Maintenance Patch 4.0",
+        image: Patch4_0,
+        price: 1500,
+        features: [
+            "Everything within the patch are included MAP EXPLORATION EXCLUDED.",
             "Runs from day 1 to last day of the patch.",
             "Dailies and weekly tasks are included with update everyday.",
             "Endgame content are included but varies depending on account.",
