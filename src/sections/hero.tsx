@@ -4,7 +4,7 @@ export default function Hero(){
     return(
         <div id='hero' className='flex items-center justify-center p-8 scroll-mt-24'>
             <div className='max-w-5xl w-full grid grid-cols-1 items-center'>
-                <div className='text-white font-istok'>
+                <div data-aos='fade-up' className='text-white font-istok'>
                     <p className='font-bold text-blue-500 text-lg mb-2'>Wuthering Waves Pilot Service</p>
                     <h1 className='font-bold text-4xl leading-tight mb-2'>Skip the grind, keep the rewards</h1>
                     <p className='max-w-xl'>
